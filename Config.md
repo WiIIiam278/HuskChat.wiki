@@ -47,6 +47,7 @@ channels:
     shortcut_commands:
       - /helpop
       - /helpme
+# Add more channels here...
 
 # Options for the /msg and /r commands
 message_command:
