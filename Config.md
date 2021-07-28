@@ -56,4 +56,4 @@ message_command:
   format:
     inbound: '&#00fb9a&%name% &8→ &#00fb9a&You&8: &f'
     outbound: '&#00fb9a&You &8→ &#00fb9a&%name%&8: &f'
-``
+```
