@@ -1,5 +1,3 @@
-## Setup
-
 1. [Download](https://www.spigotmc.org/resources/huskchat.94496/) `HuskChat.jar`
 2. Drag it into the `/plugins/` folder on your proxy server (BungeeCord or Velocity; 1.16+; Java 16+. Derivatives like
    Waterfall should work fine too)
