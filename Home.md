@@ -2,6 +2,19 @@
 
 # HuskChat Wiki
 
-> **PLEASE NOTE:** Contents of the HuskChat wiki are currently out of date. Please refer to the [README](https://github.com/WiIIiam278/HuskChat) for the current docs. The wiki will be updated in due course!
-
 Welcome to the HuskChat Wiki, the documentation and help pages for the simple, customizable no-frills Minecraft proxy chat system developed by William278.
+
+## Browse the Wiki 
+* 🏠 [[Home]]  
+* 📂 [Download HuskChat](https://www.spigotmc.org/resources/huskchat.94496/)  
+* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
+
+### Setup
+* 📚 [[Setup]]    
+* 🖥️ [Commands & Permissions](Commands-&-Permissions)      
+
+### Channels
+* 📺 [[Channels]]    
+* ✍️ [Formatting & Placeholders](Formatting-&-Placeholders)    
+* 🤫 [Filters & Replacers](Filters-&-Replacers)    
+* 🔎 [Social & Local Spy](Social-&-Local-Spy)    
