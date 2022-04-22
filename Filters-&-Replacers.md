@@ -1,5 +1,3 @@
-### Channel Filters & Replacers
-
 The `filtered:` property of a channel lets you specify whether a message sent to a channel should be filtered first by
 the enabled filters and message replacers defined in the `chat_filters` and `message_replacers` section of
 the `config.yml` file. To use a filter, ensure the channel you want to be filtered has `filtered` enabled and that the
