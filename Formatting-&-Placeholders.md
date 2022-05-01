@@ -27,3 +27,14 @@ These display the current time
 * `%day%` - dd
 * `%month%` - MM
 * `%year%` - yyyy
+
+#### Private message placeholders
+In private messages, the placeholders are applied to the sender of the message.
+
+There are additional placeholders for group private messages:
+* `%group_amount%` (number of members in the group private message)
+* `%group_amount_subscript%` (number of members in the group private message, in subscript font)
+* `%group_members_comma_separated%` (comma separated list of members in the group private message)
+* `%group_members%` (newline separated list of members in the group private message)
+
+The local spy message formatting lets you format both the message sender and receiver with the same placeholders listed above. The sender and receiver are disambiguated with prefixes; i.e. `%sender_(placeholder)% and %receiver_(placeholder)%
