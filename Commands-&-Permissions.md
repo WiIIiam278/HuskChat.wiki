@@ -19,4 +19,4 @@ You can configure these in the channel config file, but by default they are `hus
 ## Chat formatting permissions
 Formatting messages also has its own permission to allow users to use minedown. 
 
-You can apply the node, `huskchat.formatting_chat`, to allow players to format there messages with any Minedown formatting. Any users attempting to use formatting without the node will simply send the format in chat as a normal message, having the format in the configuration file be used instead.
+You can apply the node, `huskchat.formatted_chat`, to allow players to format there messages with any Minedown formatting. Any users attempting to use formatting without the node will simply send the format in chat as a normal message, having the format in the configuration file be used instead.
