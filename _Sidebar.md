@@ -1,12 +1,17 @@
-### **HuskChat Wiki**  
-&nbsp;&nbsp;&nbsp;🏠 [[Home]]  
-&nbsp;&nbsp;&nbsp;📂 [Download HuskChat](https://www.spigotmc.org/resources/huskchat.94496/)  
-&nbsp;&nbsp;&nbsp;💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
-**Setup**   
-&nbsp;&nbsp;&nbsp;📚 [[Setup]]    
-&nbsp;&nbsp;&nbsp;🖥️ [Commands & Permissions](Commands-&-Permissions)      
-**Channels**    
-&nbsp;&nbsp;&nbsp;📺 [[Channels]]    
-&nbsp;&nbsp;&nbsp;✍️ [Formatting & Placeholders](Formatting-&-Placeholders)    
-&nbsp;&nbsp;&nbsp;🤫 [Filters & Replacers](Filters-&-Replacers)    
-&nbsp;&nbsp;&nbsp;🔎 [Social & Local Spy](Social-&-Local-Spy)    
+## Guides
+* 📚 [[Setup]]
+* 🖥️ [[Commands and Permissions]]
+
+## Documentation
+* 📺 [[Channels]]
+* ✍️ [[Formatting and Placeholders]]
+* 🤫 [[Filters and Replacers]]
+* 🔎 [[Social and Local Spy]]
+
+## Links
+* 💻 [GitHub](https://github.com/WiIIiam278/HuskChat)
+* 📂 [Downloads](https://www.spigotmc.org/resources/huskchat.94496/)
+  * 🚰 [Spigot](https://www.spigotmc.org/resources/huskchat.94496/)
+  * 🛒 [Polymart](https://polymart.org/resource/huskchat.1217)
+  * 🔧 [Modrinth](https://modrinth.com/plugin/huskchat)
+* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)
