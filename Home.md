@@ -1,20 +1,21 @@
-[![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskChat)
+# [![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
 
-# HuskChat Wiki
+Welcome! This is the plugin documentation for HuskChat&mdash;the no-frills proxy chat plugin for Minecraft: Java Edition. Please click through to the topic you'd like to read about.
 
-Welcome to the HuskChat Wiki, the documentation and help pages for the simple, customizable no-frills Minecraft proxy chat system developed by William278.
+## Guides
+* 📚 [[Setup]]
+* 🖥️ [[Commands and Permissions]]
 
-## Browse the Wiki 
-* 🏠 [[Home]]  
-* 📂 [Download HuskChat](https://www.spigotmc.org/resources/huskchat.94496/)  
-* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
+## Documentation
+* 📺 [[Channels]]
+* ✍️ [[Formatting and Placeholders]]
+* 🤫 [[Filters and Replacers]]
+* 🔎 [[Social and Local Spy]]
 
-### Setup
-* 📚 [[Setup]]    
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)      
-
-### Channels
-* 📺 [[Channels]]    
-* ✍️ [Formatting & Placeholders](Formatting-&-Placeholders)    
-* 🤫 [Filters & Replacers](Filters-&-Replacers)    
-* 🔎 [Social & Local Spy](Social-&-Local-Spy)    
+## Links
+* 💻 [GitHub](https://github.com/WiIIiam278/HuskChat)
+* 📂 [Downloads](https://www.spigotmc.org/resources/huskchat.94496/)
+  * 🚰 [Spigot](https://www.spigotmc.org/resources/huskchat.94496/)
+  * 🛒 [Polymart](https://polymart.org/resource/huskchat.1217)
+  * 🔧 [Modrinth](https://modrinth.com/plugin/huskchat)
+* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)
