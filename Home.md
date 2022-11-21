@@ -1,14 +1,13 @@
-# [![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
-
+# [![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskChat)
 Welcome! This is the plugin documentation for HuskChat&mdash;the no-frills proxy chat plugin for Minecraft: Java Edition. Please click through to the topic you'd like to read about.
 
 ## Guides
 * 📚 [[Setup]]
-* 🖥️ [[Commands and Permissions]]
+* 🖥️ [[Commands]]
 
 ## Documentation
 * 📺 [[Channels]]
-* ✍️ [[Formatting and Placeholders]]
+* ✍️ [[Formatting]]
 * 🤫 [[Filters and Replacers]]
 * 🔎 [[Social and Local Spy]]
 

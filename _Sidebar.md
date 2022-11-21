@@ -1,10 +1,10 @@
 ## Guides
 * 📚 [[Setup]]
-* 🖥️ [[Commands and Permissions]]
+* 🖥️ [[Commands]]
 
 ## Documentation
 * 📺 [[Channels]]
-* ✍️ [[Formatting and Placeholders]]
+* ✍️ [[Formatting]]
 * 🤫 [[Filters and Replacers]]
 * 🔎 [[Social and Local Spy]]
 

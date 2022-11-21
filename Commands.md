@@ -1,3 +1,5 @@
+HuskChat provides a number of commands, for switching channels, sending broadcasts and messaging players and groups of players. Channels can also be restricted behind send and receive permission nodes.
+
 ## List of Commands
 | Command           | Usage                             | Aliases                                            | Description                                              | Permission                                                  |
 |-------------------|-----------------------------------|----------------------------------------------------|----------------------------------------------------------|-------------------------------------------------------------|
