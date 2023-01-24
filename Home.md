@@ -1,4 +1,4 @@
-# [![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskChat)
+# [![HuskChat banner](https://raw.githubusercontent.com/WiIIiam278/HuskChat/master/images/banner.png)](https://github.com/WiIIiam278/HuskChat)
 Welcome! This is the plugin documentation for HuskChat&mdash;the no-frills proxy chat plugin for Minecraft: Java Edition. Please click through to the topic you'd like to read about.
 
 ## Guides
