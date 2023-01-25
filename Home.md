@@ -4,6 +4,7 @@ Welcome! This is the plugin documentation for HuskChat&mdash;the no-frills proxy
 ## Guides
 * 📚 [[Setup]]
 * 🖥️ [[Commands]]
+* ⚙️ [[Backend Chat Entry]]
 
 ## Documentation
 * 📺 [[Channels]]
