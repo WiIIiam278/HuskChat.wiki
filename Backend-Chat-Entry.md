@@ -1,7 +1,7 @@
 This page provides information on using HuskChat on the proxy with backend (Spigot) plugins that rely on using chat for data entry.
 
 ## Background
-Plugins that rely on users entering things in chat to set names are misusing the chat API. Data entry should be done through commands, not through chat. Especially with the arrival of Minecraft 1.19.1, plugins should move away from supporting this (even if it is convenient). 
+Plugins that rely on users entering things in chat to set names are not using the chat API in the way it was intended. Data entry should be done through commands, not through chat. Especially with the arrival of Minecraft 1.19.1, plugins should move away from relying on this (even if it is convenient). 
 
 Anvil menus, command entry, sign menus and other methods of data entry should be used. Some plugins, like *QuickShopReremake* provide command alternatives (`/i <amount>`) for data entry for this reason exactly.
 
