@@ -1,6 +1,7 @@
 ## Guides
 * 📚 [[Setup]]
 * 🖥️ [[Commands]]
+* ⚙️ [[Backend Chat Entry]]
 
 ## Documentation
 * 📺 [[Channels]]
