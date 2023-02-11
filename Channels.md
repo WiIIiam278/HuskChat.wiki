@@ -45,9 +45,9 @@ available:
 * `GLOBAL` - Message is broadcast globally to those with permissions via the proxy
 * `LOCAL` - Message is broadcast via the proxy to players who have permission and are on the same server as the source
 * `PASSTHROUGH` - Message is not handled by the proxy and is instead passed to the backend server
-* `GLOBAL_PASSTHROUGH` - Message is broadcast via the proxy to players who have permission and are on the same server as
+* `GLOBAL_PASSTHROUGH` - Message is broadcast globally to those with permissions via the proxy and is additionally passed
+* `LOCAL_PASSTHROUGH` - Message is broadcast via the proxy to players who have permission and are on the same server as
   the source and is additionally passed to the backend server
-* `LOCAL_PASSTHROUGH` - Message is broadcast globally to those with permissions via the proxy and is additionally passed
   to the backend server
 
 ### Default channels
