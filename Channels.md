@@ -1,5 +1,5 @@
 Channels are what players talk in and can be switched between using the /channel command or specialised channel shortcut
-command. By default, HuskSync has the following channels setup, perfect for a typical proxy server setup:
+command. By default, HuskChat has the following channels setup, perfect for a typical proxy server setup:
 
 * `local` - Local scoped channel with `/local`, `/l` shortcut commands, for sending messages to players on the same
   server.
@@ -20,7 +20,7 @@ Fields not marked as required will be set to a default value.
 
 ```yaml
 channels:
-  ...
+  #...
   staff: # (Required) The ID of the channel. To switch to this channel, users would execute /channel staff
     format: '&e[Staff] %name%: &7' # (Required) Display format of the channel - See below
     broadcast_scope: GLOBAL # Broadcast scope of the channel - See below
@@ -34,7 +34,7 @@ channels:
       - /sc
     restricted_servers: # List of servers where messages in this channel can't be sent or received
       - hub
-  ...
+  #...
 ```
 
 ### Channel scope
